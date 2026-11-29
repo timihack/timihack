@@ -10,6 +10,7 @@ import {
 } from "lucide-react";
 import MobileNavigation from "@/components/MobileNavigation";
 import SiteAnimations from "@/components/SiteAnimations";
+import MorphingMark from "@/components/MorphingMark";
 
 const navigation = [
   { href: "#about", label: "About" },
@@ -172,12 +173,18 @@ export default function Home() {
               <div className="hero-name">
                 <p className="hero-intro">Hello, I&apos;m</p>
                 <h1 id="hero-title">
-                  Adeniran
-                  <br />
-                  John<span className="accent">.</span>
+                  <span className="hero-line">
+                    <span className="hero-line-text">Adeniran</span>
+                  </span>{" "}
+                  <span className="hero-line">
+                    <span className="hero-line-text">
+                      John<span className="accent">.</span>
+                    </span>
+                  </span>
                 </h1>
               </div>
               <div className="hero-copy">
+                <MorphingMark />
                 <h2>
                   Backend &amp;
                   <br /> <span className="accent">AI engineer.</span>
@@ -304,7 +311,10 @@ export default function Home() {
                 </div>
                 <div className="project-example">
                   <div className="example-header">
-                    <span>Protect a FastAPI route</span>
+                    <span className="example-heading">
+                      <MorphingMark mode="svg" />
+                      Protect a FastAPI route
+                    </span>
                     <span>Python</span>
                   </div>
                   <div className="example-code">
